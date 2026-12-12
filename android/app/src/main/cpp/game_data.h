@@ -6,7 +6,7 @@
 #include <stdexcept>
 #include <android/log.h>
 
-constexpr const char* kGameRoot = "/storage/emulated/0/nfsmw";
+constexpr const char* kGameRoot = "/storage/emulated/0/_Games/Native/Need For Speed Most Wanted Black Edition";
 inline void checkGameData() {
     const std::string root(kGameRoot);
     FILE* exe = std::fopen((root + "/speed.exe").c_str(), "rb");
